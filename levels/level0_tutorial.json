@@ -1,0 +1,22 @@
+{
+  "rows": 6,
+  "cols": 6,
+  "objective": "Tutorial: connect the Input (IN 1) to the Output target (OUT T1).",
+  "maxMoves": 12,
+  "components": [
+    { "r": 2, "c": 0, "type": "Input", "value": 1, "locked": true },
+    { "r": 2, "c": 5, "type": "Output", "target": 1, "locked": true }
+  ],
+  "tutorialSteps": [
+    { "text": "Welcome! Your goal is to make the Output match its target (T1)." },
+    { "text": "This is the Input. It currently outputs 1.", "r": 2, "c": 0 },
+    { "text": "This is the Output. It needs to receive a 1 (T1).", "r": 2, "c": 5 },
+    { "text": "Select the Wire tool, then place wires to connect the path." },
+    { "text": "Place a wire here.", "r": 2, "c": 1 },
+    { "text": "Place a wire here.", "r": 2, "c": 2 },
+    { "text": "Place a wire here.", "r": 2, "c": 3 },
+    { "text": "Place a wire here.", "r": 2, "c": 4 },
+    { "text": "Press EVALUATE to animate signal flow." },
+    { "text": "If OUT matches T1, you win. Try the next level!" }
+  ]
+}

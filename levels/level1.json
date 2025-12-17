@@ -1,0 +1,8 @@
+{
+  "rows": 6,
+  "cols": 6,
+  "components": [
+    { "r": 2, "c": 0, "type": "Input", "value": 1, "locked": true },
+    { "r": 2, "c": 5, "type": "Output", "target": 1, "locked": true }
+  ]
+}

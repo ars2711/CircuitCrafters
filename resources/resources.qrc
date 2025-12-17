@@ -1,0 +1,11 @@
+<RCC>
+  <qresource prefix="/sprites">
+    <file>sprites/gate_and.svg</file>
+    <file>sprites/gate_or.svg</file>
+    <file>sprites/gate_not.svg</file>
+    <file>sprites/gate_xor.svg</file>
+    <file>sprites/input.svg</file>
+    <file>sprites/output.svg</file>
+    <file>sprites/wire.svg</file>
+  </qresource>
+</RCC>
