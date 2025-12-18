@@ -8,4 +8,12 @@
     <file>sprites/output.svg</file>
     <file>sprites/wire.svg</file>
   </qresource>
+  <qresource prefix="/levels">
+    <file>../levels/level0_tutorial.json</file>
+    <file>../levels/level1.json</file>
+    <file>../levels/level2.json</file>
+    <file>../levels/level3.json</file>
+    <file>../levels/level4.json</file>
+    <file>../levels/level5.json</file>
+  </qresource>
 </RCC>

@@ -1,5 +1,5 @@
-C:/Users/arsal/Desktop/CircuitCrafters/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/circuit_crafters_autogen/UVLADIE3JM/moc_mainwindow.cpp: C:/Users/arsal/Desktop/CircuitCrafters/src/mainwindow.h \
-  C:/Users/arsal/Desktop/CircuitCrafters/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/circuit_crafters_autogen/moc_predefs.h \
+C:/Users/arsal/Documents/GitHub/CircuitCrafters/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/circuit_crafters_autogen/UVLADIE3JM/moc_mainwindow.cpp: C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/mainwindow.h \
+  C:/Users/arsal/Documents/GitHub/CircuitCrafters/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/circuit_crafters_autogen/moc_predefs.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/QJsonObject \
   C:/Qt/6.10.1/mingw_64/include/QtCore/QParallelAnimationGroup \
   C:/Qt/6.10.1/mingw_64/include/QtCore/QPoint \
@@ -436,4 +436,4 @@ C:/Users/arsal/Desktop/CircuitCrafters/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debu
   C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h \
   C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
   C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
-  C:/Users/arsal/Desktop/CircuitCrafters/src/core.h
+  C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/core.h

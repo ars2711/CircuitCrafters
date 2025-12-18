@@ -1,0 +1,22 @@
+# Build outputs
+/build/
+/build-*/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Qt Creator / Qt
+*.user
+*.user.*
+*.pro.user
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# OS
+.DS_Store
+Thumbs.db

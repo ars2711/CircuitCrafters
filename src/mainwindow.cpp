@@ -26,6 +26,20 @@
 #include <algorithm>
 #include <QSvgRenderer>
 
+static bool readTextFileQt(const QString &path, QString &outText, QString &outErr) {
+    QFile f(path);
+    if (!f.open(QIODevice::ReadOnly | QIODevice::Text)) {
+        outErr = f.errorString();
+        return false;
+    }
+    outText = QString::fromUtf8(f.readAll());
+    return true;
+}
+
+static bool isQtResourcePath(const QString &p) {
+    return p.startsWith(":/");
+}
+
 static QString buildTheme(bool dark, QString &bgOut) {
     const QString bg          = dark ? "#0f1115" : "#f7f9fc";
     const QString panel       = dark ? "#151a20" : "#eef2f8";
@@ -514,14 +528,26 @@ void MainWindow::loadAvailableLevels() {
     levelFiles.clear();
     levelDescriptions.clear();
 
-    // Try to find levels directory using absolute path
-    QString levelsPath = absoluteLevelPath("levels");
-    QDir dir(levelsPath);
-    
-    if (dir.exists()) {
-        const QStringList files = dir.entryList(QStringList() << "*.json", QDir::Files, QDir::Name);
-        for (const QString &f : files) {
-            levelFiles << ("levels/" + f);
+    // Prefer levels embedded in the Qt resource system.
+    {
+        QDir resDir(":/levels");
+        if (resDir.exists()) {
+            const QStringList files = resDir.entryList(QStringList() << "*.json", QDir::Files, QDir::Name);
+            for (const QString &f : files) {
+                levelFiles << (":/levels/" + f);
+            }
+        }
+    }
+
+    // Fallback: Try to find levels directory on disk.
+    if (levelFiles.isEmpty()) {
+        QString levelsPath = absoluteLevelPath("levels");
+        QDir dir(levelsPath);
+        if (dir.exists()) {
+            const QStringList files = dir.entryList(QStringList() << "*.json", QDir::Files, QDir::Name);
+            for (const QString &f : files) {
+                levelFiles << ("levels/" + f);
+            }
         }
     }
 
@@ -976,11 +1002,15 @@ void MainWindow::onLoadClicked() {
     QString f = QFileDialog::getOpenFileName(this, "Load Level", "", "JSON Files (*.json)");
     if (f.isEmpty()) return;
 
-    std::ifstream ifs(absoluteLevelPath(f).toStdString());
-    std::string s((std::istreambuf_iterator<char>(ifs)), std::istreambuf_iterator<char>());
+    QString text;
+    QString err;
+    if (!readTextFileQt(f, text, err)) {
+        QMessageBox::warning(this, "Error", QString("Failed to load level.\n%1\n%2").arg(f, err));
+        return;
+    }
 
-    if (board.loadFromJsonString(s)) drawBoard();
-    else QMessageBox::warning(this, "Error", "Failed to load level.");
+    if (board.loadFromJsonString(text.toStdString())) drawBoard();
+    else QMessageBox::warning(this, "Error", "Failed to parse level JSON.");
 }
 
 void MainWindow::onSaveClicked() {
@@ -1010,24 +1040,23 @@ void MainWindow::loadLevel(int index) {
     if (index < 0 || index >= levelFiles.size())
         return;
 
-    QString filePath = absoluteLevelPath(levelFiles[index]);
-    std::ifstream ifs(filePath.toStdString());
-    if (!ifs.is_open()) {
-        QString errMsg = QString("Failed to load level file.\nAttempted path: %1\n\nApp dir: %2\nCurrent dir: %3")
+    const QString requested = levelFiles[index];
+    const QString filePath = isQtResourcePath(requested) ? requested : absoluteLevelPath(requested);
+
+    QString jsonText;
+    QString err;
+    if (!readTextFileQt(filePath, jsonText, err)) {
+        QString errMsg = QString("Failed to load level file.\nAttempted path: %1\n\nApp dir: %2\nCurrent dir: %3\n\nError: %4")
             .arg(filePath)
             .arg(QCoreApplication::applicationDirPath())
-            .arg(QDir::currentPath());
+            .arg(QDir::currentPath())
+            .arg(err);
         QMessageBox::warning(this, "Error", errMsg);
         return;
     }
 
-    std::string json(
-        (std::istreambuf_iterator<char>(ifs)),
-        std::istreambuf_iterator<char>()
-    );
-
     // Try to parse objective + tutorial steps if present
-    QString qjson = QString::fromStdString(json);
+    QString qjson = jsonText;
     QJsonParseError jerr;
     QJsonDocument jdoc = QJsonDocument::fromJson(qjson.toUtf8(), &jerr);
     QJsonObject levelObj;
@@ -1052,7 +1081,7 @@ void MainWindow::loadLevel(int index) {
         objectiveLabel->setText(QString("Level %1 (%2): %3").arg(index + 1).arg(tag).arg(currentObjective));
     }
 
-    board.loadFromJsonString(json);
+    board.loadFromJsonString(jsonText.toStdString());
     currentLevel = index;
     lastEval = EvalResult(); // clear old evaluation
     incorrectOutputs.clear();
