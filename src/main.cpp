@@ -10,7 +10,6 @@ int main(int argc, char *argv[])
     QCoreApplication::setApplicationName("CircuitCrafters");
 
     // Runtime icon
-    // TODO: the Windows .exe icon itself requires a real .ico + .rc at build time.
     QApplication::setWindowIcon(QIcon(":/sprites/sprites/gate_and.svg"));
 
     MainWindow w;
