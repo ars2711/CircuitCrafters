@@ -1,0 +1,12 @@
+{
+  "rows": 9,
+  "cols": 9,
+  "objective": "Split the world: one output wants light, the other wants shadow.",
+  "maxMoves": 30,
+  "maxGates": 3,
+  "components": [
+    { "r": 4, "c": 0, "type": "Input", "value": 1, "locked": true },
+    { "r": 4, "c": 8, "type": "Output", "target": 1, "locked": true },
+    { "r": 7, "c": 8, "type": "Output", "target": 0, "locked": true }
+  ]
+}

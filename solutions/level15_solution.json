@@ -1,0 +1,33 @@
+{
+  "rows": 12,
+  "cols": 12,
+  "objective": "Final arc: route, betray, restore the signal",
+  "components": [
+    { "r": 6, "c": 0, "type": "Input", "value": 1, "locked": true },
+    { "r": 6, "c": 1, "type": "Wire" },
+    { "r": 6, "c": 2, "type": "Wire" },
+    { "r": 6, "c": 3, "type": "Wire" },
+    { "r": 6, "c": 4, "type": "Wire" },
+    { "r": 5, "c": 4, "type": "Wire" },
+    { "r": 4, "c": 4, "type": "Wire" },
+    { "r": 3, "c": 4, "type": "Wire" },
+    { "r": 2, "c": 4, "type": "NOT" },
+    { "r": 2, "c": 5, "type": "Wire" },
+    { "r": 2, "c": 6, "type": "Wire" },
+    { "r": 2, "c": 7, "type": "Wire" },
+    { "r": 2, "c": 8, "type": "Wire" },
+    { "r": 2, "c": 9, "type": "Wire" },
+    { "r": 2, "c": 10, "type": "Wire" },
+    { "r": 2, "c": 11, "type": "Output", "target": 0, "locked": true },
+    { "r": 7, "c": 4, "type": "Wire" },
+    { "r": 8, "c": 4, "type": "Wire" },
+    { "r": 9, "c": 4, "type": "Wire" },
+    { "r": 9, "c": 5, "type": "Wire" },
+    { "r": 9, "c": 6, "type": "Wire" },
+    { "r": 9, "c": 7, "type": "Wire" },
+    { "r": 9, "c": 8, "type": "Wire" },
+    { "r": 9, "c": 9, "type": "Wire" },
+    { "r": 9, "c": 10, "type": "Wire" },
+    { "r": 9, "c": 11, "type": "Output", "target": 1, "locked": true }
+  ]
+}

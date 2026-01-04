@@ -1,9 +1,14 @@
 C:/Users/arsal/Documents/GitHub/CircuitCrafters/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/circuit_crafters_autogen/UVLADIE3JM/moc_mainwindow.cpp: C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/mainwindow.h \
   C:/Users/arsal/Documents/GitHub/CircuitCrafters/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/circuit_crafters_autogen/moc_predefs.h \
+  C:/Qt/6.10.1/mingw_64/include/QtCore/QDateTime \
+  C:/Qt/6.10.1/mingw_64/include/QtCore/QHash \
   C:/Qt/6.10.1/mingw_64/include/QtCore/QJsonObject \
   C:/Qt/6.10.1/mingw_64/include/QtCore/QParallelAnimationGroup \
   C:/Qt/6.10.1/mingw_64/include/QtCore/QPoint \
   C:/Qt/6.10.1/mingw_64/include/QtCore/QPropertyAnimation \
+  C:/Qt/6.10.1/mingw_64/include/QtCore/QSet \
+  C:/Qt/6.10.1/mingw_64/include/QtCore/QSettings \
+  C:/Qt/6.10.1/mingw_64/include/QtCore/QString \
   C:/Qt/6.10.1/mingw_64/include/QtCore/QVector \
   C:/Qt/6.10.1/mingw_64/include/QtCore/q17memory.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/q20functional.h \
@@ -14,6 +19,7 @@ C:/Users/arsal/Documents/GitHub/CircuitCrafters/build/Desktop_Qt_6_10_1_MinGW_64
   C:/Qt/6.10.1/mingw_64/include/QtCore/q23type_traits.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/q23utility.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qabstractanimation.h \
+  C:/Qt/6.10.1/mingw_64/include/QtCore/qabstractitemmodel.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qalgorithms.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qalloc.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qanimationgroup.h \
@@ -100,6 +106,7 @@ C:/Users/arsal/Documents/GitHub/CircuitCrafters/build/Desktop_Qt_6_10_1_MinGW_64
   C:/Qt/6.10.1/mingw_64/include/QtCore/qscopedpointer.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qscopeguard.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qset.h \
+  C:/Qt/6.10.1/mingw_64/include/QtCore/qsettings.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qshareddata.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qshareddata_impl.h \
   C:/Qt/6.10.1/mingw_64/include/QtCore/qsharedpointer.h \
@@ -176,12 +183,15 @@ C:/Users/arsal/Documents/GitHub/CircuitCrafters/build/Desktop_Qt_6_10_1_MinGW_64
   C:/Qt/6.10.1/mingw_64/include/QtGui/qregion.h \
   C:/Qt/6.10.1/mingw_64/include/QtGui/qrgb.h \
   C:/Qt/6.10.1/mingw_64/include/QtGui/qrgba64.h \
+  C:/Qt/6.10.1/mingw_64/include/QtGui/qtextcursor.h \
   C:/Qt/6.10.1/mingw_64/include/QtGui/qtextdocument.h \
+  C:/Qt/6.10.1/mingw_64/include/QtGui/qtextformat.h \
   C:/Qt/6.10.1/mingw_64/include/QtGui/qtextoption.h \
   C:/Qt/6.10.1/mingw_64/include/QtGui/qtgui-config.h \
   C:/Qt/6.10.1/mingw_64/include/QtGui/qtguiexports.h \
   C:/Qt/6.10.1/mingw_64/include/QtGui/qtguiglobal.h \
   C:/Qt/6.10.1/mingw_64/include/QtGui/qtransform.h \
+  C:/Qt/6.10.1/mingw_64/include/QtGui/qvalidator.h \
   C:/Qt/6.10.1/mingw_64/include/QtGui/qwindowdefs.h \
   C:/Qt/6.10.1/mingw_64/include/QtGui/qwindowdefs_win.h \
   C:/Qt/6.10.1/mingw_64/include/QtMultimedia/QSoundEffect \
@@ -190,6 +200,8 @@ C:/Users/arsal/Documents/GitHub/CircuitCrafters/build/Desktop_Qt_6_10_1_MinGW_64
   C:/Qt/6.10.1/mingw_64/include/QtMultimedia/qtmultimedia-config.h \
   C:/Qt/6.10.1/mingw_64/include/QtMultimedia/qtmultimediaexports.h \
   C:/Qt/6.10.1/mingw_64/include/QtMultimedia/qtmultimediaglobal.h \
+  C:/Qt/6.10.1/mingw_64/include/QtWidgets/QCheckBox \
+  C:/Qt/6.10.1/mingw_64/include/QtWidgets/QComboBox \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/QGraphicsOpacityEffect \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/QGraphicsScene \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/QGraphicsView \
@@ -197,13 +209,20 @@ C:/Users/arsal/Documents/GitHub/CircuitCrafters/build/Desktop_Qt_6_10_1_MinGW_64
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/QGroupBox \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/QHBoxLayout \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/QLabel \
+  C:/Qt/6.10.1/mingw_64/include/QtWidgets/QLineEdit \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/QMainWindow \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/QPushButton \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/QStackedWidget \
+  C:/Qt/6.10.1/mingw_64/include/QtWidgets/QToolButton \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/QVBoxLayout \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/qabstractbutton.h \
+  C:/Qt/6.10.1/mingw_64/include/QtWidgets/qabstractitemdelegate.h \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/qabstractscrollarea.h \
+  C:/Qt/6.10.1/mingw_64/include/QtWidgets/qabstractslider.h \
+  C:/Qt/6.10.1/mingw_64/include/QtWidgets/qabstractspinbox.h \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/qboxlayout.h \
+  C:/Qt/6.10.1/mingw_64/include/QtWidgets/qcheckbox.h \
+  C:/Qt/6.10.1/mingw_64/include/QtWidgets/qcombobox.h \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/qframe.h \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/qgraphicseffect.h \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/qgraphicsscene.h \
@@ -213,12 +232,19 @@ C:/Users/arsal/Documents/GitHub/CircuitCrafters/build/Desktop_Qt_6_10_1_MinGW_64
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/qlabel.h \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/qlayout.h \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/qlayoutitem.h \
+  C:/Qt/6.10.1/mingw_64/include/QtWidgets/qlineedit.h \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/qmainwindow.h \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/qpushbutton.h \
+  C:/Qt/6.10.1/mingw_64/include/QtWidgets/qrubberband.h \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/qscrollarea.h \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/qsizepolicy.h \
+  C:/Qt/6.10.1/mingw_64/include/QtWidgets/qslider.h \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/qstackedwidget.h \
+  C:/Qt/6.10.1/mingw_64/include/QtWidgets/qstyle.h \
+  C:/Qt/6.10.1/mingw_64/include/QtWidgets/qstyleoption.h \
+  C:/Qt/6.10.1/mingw_64/include/QtWidgets/qtabbar.h \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/qtabwidget.h \
+  C:/Qt/6.10.1/mingw_64/include/QtWidgets/qtoolbutton.h \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/qtwidgets-config.h \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/qtwidgetsexports.h \
   C:/Qt/6.10.1/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
@@ -436,4 +462,5 @@ C:/Users/arsal/Documents/GitHub/CircuitCrafters/build/Desktop_Qt_6_10_1_MinGW_64
   C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h \
   C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
   C:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
-  C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/core.h
+  C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/core.h \
+  C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/profile.h

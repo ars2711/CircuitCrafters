@@ -1,0 +1,12 @@
+{
+  "rows": 12,
+  "cols": 12,
+  "objective": "Final of the first arc: route the signal, then betray it, then restore it.",
+  "maxMoves": 60,
+  "maxGates": 5,
+  "components": [
+    { "r": 6, "c": 0, "type": "Input", "value": 1, "locked": true },
+    { "r": 2, "c": 11, "type": "Output", "target": 0, "locked": true },
+    { "r": 9, "c": 11, "type": "Output", "target": 1, "locked": true }
+  ]
+}

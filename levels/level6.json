@@ -1,0 +1,10 @@
+{
+  "rows": 6,
+  "cols": 6,
+  "objective": "Invert the signal: turn IN 0 into OUT T1 using a NOT gate.",
+  "maxMoves": 18,
+  "components": [
+    { "r": 2, "c": 0, "type": "Input", "value": 0, "locked": true },
+    { "r": 2, "c": 5, "type": "Output", "target": 1, "locked": true }
+  ]
+}

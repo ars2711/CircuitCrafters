@@ -10,10 +10,10 @@ enum class CompType { Empty, Input, Wire, AND, OR, NOT, XOR, Output, Resistor, C
 
 struct Comp {
     CompType type = CompType::Empty;
-    int rotation = 0; // 0..3 for orientation if needed
-    bool value = false; // For Inputs; otherwise computed
-    bool fixedInput = false; // true if this comp is an Input with fixed value
-    bool targetValue = true; // only used if type == Output
+    int rotation = 0; // 0..3 (kept for future orientation support)
+    bool value = false; // used for Inputs; other cells get their value during evaluation
+    bool fixedInput = false; // true if this input is locked by the level
+    bool targetValue = true; // only used for Output: what value we want to see
     bool locked = false;
 
     Comp() = default;
@@ -39,8 +39,10 @@ public:
     
 
 
-    // load/save JSON
+    // Loads a level/save from a JSON string
     bool loadFromJsonString(const std::string& s);
+
+    // Saves the current board to JSON (mainly used for editor/save feature)
     std::string toJsonString() const;
 
     // helpers
@@ -52,13 +54,19 @@ private:
 };
 
 struct EvalResult {
+    // Final value at each Output cell
     std::map<std::pair<int,int>, bool> outputs;
+
+    // Value of each cell that ended up with a computed value (for UI coloring)
     std::map<std::pair<int,int>, bool> cellValues;
+
+    // Note: the UI currently checks targets itself, so success just means "evaluation ran"
     bool success = false;
     std::string message;
 };
 
-// Evaluate board: returns outputs for each Output cell and success flag if all outputs match target presence in board
+// Evaluates the board and returns computed values.
+// Important: the win check (comparing to targetValue) is done in MainWindow.
 EvalResult evaluateBoard(const Board& b);
 
 #endif // CORE_H

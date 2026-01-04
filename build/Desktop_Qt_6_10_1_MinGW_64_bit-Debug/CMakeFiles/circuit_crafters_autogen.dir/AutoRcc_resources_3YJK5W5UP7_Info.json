@@ -9,6 +9,8 @@
 	"INCLUDE_DIR" : "C:/Users/arsal/Documents/GitHub/CircuitCrafters/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/circuit_crafters_autogen/include",
 	"INPUTS" : 
 	[
+		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/sounds/place.wav",
+		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/sounds/win.wav",
 		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/resources/sprites/gate_and.svg",
 		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/resources/sprites/input.svg",
 		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/resources/sprites/output.svg",
@@ -17,11 +19,21 @@
 		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/resources/sprites/wire.svg",
 		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/resources/sprites/gate_not.svg",
 		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/levels/level1.json",
+		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/levels/level15.json",
 		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/levels/level0_tutorial.json",
+		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/levels/level6.json",
+		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/levels/level8.json",
+		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/levels/level14.json",
 		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/levels/level5.json",
+		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/levels/level11.json",
 		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/levels/level4.json",
 		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/levels/level3.json",
-		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/levels/level2.json"
+		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/levels/level2.json",
+		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/levels/level10.json",
+		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/levels/level13.json",
+		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/levels/level7.json",
+		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/levels/level12.json",
+		"C:/Users/arsal/Documents/GitHub/CircuitCrafters/levels/level9.json"
 	],
 	"LOCK_FILE" : "C:/Users/arsal/Documents/GitHub/CircuitCrafters/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/circuit_crafters_autogen.dir/AutoRcc_resources_3YJK5W5UP7_Lock.lock",
 	"MULTI_CONFIG" : false,

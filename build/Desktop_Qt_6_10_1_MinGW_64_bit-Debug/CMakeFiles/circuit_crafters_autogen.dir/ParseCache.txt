@@ -2,10 +2,15 @@
 C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/core.h
 C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/mainwindow.h
  mmc:Q_OBJECT
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/QDateTime
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/QHash
  mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/QJsonObject
  mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/QParallelAnimationGroup
  mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/QPoint
  mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/QPropertyAnimation
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/QSet
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/QSettings
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/QString
  mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/QVector
  mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/q17memory.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/q20functional.h
@@ -16,6 +21,7 @@ C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/mainwindow.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/q23type_traits.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/q23utility.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/qabstractanimation.h
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/qabstractitemmodel.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/qalgorithms.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/qalloc.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/qanimationgroup.h
@@ -102,6 +108,7 @@ C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/mainwindow.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/qscopedpointer.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/qscopeguard.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/qset.h
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/qsettings.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/qshareddata.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/qshareddata_impl.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtCore/qsharedpointer.h
@@ -178,12 +185,15 @@ C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/mainwindow.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtGui/qregion.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtGui/qrgb.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtGui/qrgba64.h
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtGui/qtextcursor.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtGui/qtextdocument.h
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtGui/qtextformat.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtGui/qtextoption.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtGui/qtgui-config.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtGui/qtguiexports.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtGui/qtguiglobal.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtGui/qtransform.h
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtGui/qvalidator.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtGui/qwindowdefs.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtGui/qwindowdefs_win.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtMultimedia/QSoundEffect
@@ -192,6 +202,8 @@ C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/mainwindow.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtMultimedia/qtmultimedia-config.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtMultimedia/qtmultimediaexports.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtMultimedia/qtmultimediaglobal.h
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/QCheckBox
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/QComboBox
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/QGraphicsOpacityEffect
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/QGraphicsScene
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/QGraphicsView
@@ -199,13 +211,20 @@ C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/mainwindow.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/QGroupBox
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/QHBoxLayout
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/QLabel
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/QLineEdit
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/QMainWindow
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/QPushButton
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/QStackedWidget
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/QToolButton
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/QVBoxLayout
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qabstractbutton.h
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qabstractitemdelegate.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qabstractscrollarea.h
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qabstractslider.h
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qabstractspinbox.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qboxlayout.h
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qcheckbox.h
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qcombobox.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qframe.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qgraphicseffect.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qgraphicsscene.h
@@ -215,12 +234,19 @@ C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/mainwindow.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qlabel.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qlayout.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qlayoutitem.h
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qlineedit.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qmainwindow.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qpushbutton.h
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qrubberband.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qscrollarea.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qsizepolicy.h
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qslider.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qstackedwidget.h
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qstyle.h
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qstyleoption.h
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qtabbar.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qtabwidget.h
+ mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qtoolbutton.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qtwidgets-config.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qtwidgetsexports.h
  mdp:C:/Qt/6.10.1/mingw_64/include/QtWidgets/qtwidgetsglobal.h
@@ -441,6 +467,9 @@ C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/mainwindow.h
  mdp:C:/Users/arsal/Documents/GitHub/CircuitCrafters/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/circuit_crafters_autogen/moc_predefs.h
  mdp:C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/core.h
  mdp:C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/mainwindow.h
+ mdp:C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/profile.h
+C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/profile.h
 C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/core.cpp
-C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/mainwindow.cpp
 C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/main.cpp
+C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/mainwindow.cpp
+C:/Users/arsal/Documents/GitHub/CircuitCrafters/src/profile.cpp

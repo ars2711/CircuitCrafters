@@ -1,0 +1,12 @@
+{
+  "rows": 11,
+  "cols": 11,
+  "objective": "Lockpick protocol: the target is TRUE only if you deny a FALSE. (NOT)",
+  "maxMoves": 40,
+  "maxGates": 2,
+  "components": [
+    { "r": 5, "c": 0, "type": "Input", "value": 0, "locked": true },
+    { "r": 0, "c": 10, "type": "Output", "target": 1, "locked": true },
+    { "r": 10, "c": 10, "type": "Output", "target": 1, "locked": true }
+  ]
+}

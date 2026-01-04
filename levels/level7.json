@@ -1,0 +1,11 @@
+{
+  "rows": 6,
+  "cols": 6,
+  "objective": "Combine two inputs: OUT becomes 1 only when both inputs are 1 (AND).",
+  "maxMoves": 22,
+  "components": [
+    { "r": 1, "c": 0, "type": "Input", "value": 1, "locked": true },
+    { "r": 3, "c": 0, "type": "Input", "value": 1, "locked": true },
+    { "r": 2, "c": 5, "type": "Output", "target": 1, "locked": true }
+  ]
+}

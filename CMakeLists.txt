@@ -15,8 +15,10 @@ add_executable(circuit_crafters
   src/main.cpp
   src/mainwindow.cpp
   src/core.cpp
+  src/profile.cpp
   src/mainwindow.h
   src/core.h
+  src/profile.h
   resources/resources.qrc
 )
 

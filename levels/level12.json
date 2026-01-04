@@ -1,0 +1,12 @@
+{
+  "rows": 10,
+  "cols": 10,
+  "objective": "The archive speaks in pairs: (A AND B) must be true.",
+  "maxMoves": 28,
+  "maxGates": 2,
+  "components": [
+    { "r": 3, "c": 0, "type": "Input", "value": 1, "locked": true },
+    { "r": 6, "c": 0, "type": "Input", "value": 0, "locked": true },
+    { "r": 4, "c": 9, "type": "Output", "target": 0, "locked": true }
+  ]
+}

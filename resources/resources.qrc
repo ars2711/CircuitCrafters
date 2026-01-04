@@ -15,5 +15,19 @@
     <file>../levels/level3.json</file>
     <file>../levels/level4.json</file>
     <file>../levels/level5.json</file>
+    <file>../levels/level6.json</file>
+    <file>../levels/level7.json</file>
+    <file>../levels/level8.json</file>
+    <file>../levels/level9.json</file>
+    <file>../levels/level10.json</file>
+    <file>../levels/level11.json</file>
+    <file>../levels/level12.json</file>
+    <file>../levels/level13.json</file>
+    <file>../levels/level14.json</file>
+    <file>../levels/level15.json</file>
+  </qresource>
+  <qresource prefix="/sounds">
+    <file>../sounds/place.wav</file>
+    <file>../sounds/win.wav</file>
   </qresource>
 </RCC>

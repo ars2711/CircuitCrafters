@@ -1,0 +1,12 @@
+{
+  "rows": 8,
+  "cols": 8,
+  "objective": "Two truths collide. Only one survives. (XOR)",
+  "maxMoves": 22,
+  "maxGates": 2,
+  "components": [
+    { "r": 2, "c": 0, "type": "Input", "value": 1, "locked": true },
+    { "r": 5, "c": 0, "type": "Input", "value": 1, "locked": true },
+    { "r": 3, "c": 7, "type": "Output", "target": 0, "locked": true }
+  ]
+}

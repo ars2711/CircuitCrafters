@@ -1,0 +1,11 @@
+{
+  "rows": 6,
+  "cols": 6,
+  "objective": "Make an exclusive signal: OUT should be 1 when inputs differ (XOR).",
+  "maxMoves": 26,
+  "components": [
+    { "r": 1, "c": 0, "type": "Input", "value": 1, "locked": true },
+    { "r": 3, "c": 0, "type": "Input", "value": 0, "locked": true },
+    { "r": 2, "c": 5, "type": "Output", "target": 1, "locked": true }
+  ]
+}
